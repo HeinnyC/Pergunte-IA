@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pergunte à IA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>💜 Pergunte à IA</h1>
+        <div class="config">
+          <input id="apiKey" type="password" placeholder="Sua API Key" />
+          <select id="model">
+            <option value="gpt-4.1-mini">GPT-4.1 Mini</option>
+            <option value="gpt-4.1">GPT-4.1</option>
+            <option value="gpt-3.5-turbo">GPT-3.5 Turbo</option>
+          </select>
+        </div>
+      </header>
+
+      <main>
+        <textarea
+          id="userQuestion"
+          placeholder="Digite sua pergunta..."
+          maxlength="200"
+        ></textarea>
+        <div id="charCount">0 / 200</div>
+
+        <div id="loading" class="hidden">⏳ Pensando...</div>
+        <div id="error" class="error hidden"></div>
+
+        <div id="responseSection" class="hidden">
+          <h2>Você perguntou:</h2>
+          <p id="showQuestion"></p>
+          <h2>Resposta da IA:</h2>
+          <div id="response" class="response"></div>
+          <div class="response-buttons">
+            <button id="copyBtn">📋 Copiar Resposta</button>
+            <button id="clearBtn">🧹 Limpar Resposta</button>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <button id="askBtn">📤 Perguntar</button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

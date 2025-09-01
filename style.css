@@ -1,0 +1,167 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d8b4fe, #fbcfe8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  width: 350px;
+  height: 600px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 3px solid #000;
+}
+
+header {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+header .config {
+  display: flex;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+header input,
+header select {
+  flex: 1;
+  padding: 6px;
+  font-size: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+main {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  resize: none;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+#charCount {
+  font-size: 12px;
+  text-align: right;
+  margin: 3px 0 10px 0;
+  color: #6b21a8;
+}
+
+#loading {
+  font-style: italic;
+  text-align: center;
+  color: #6d28d9;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 8px;
+}
+
+.response {
+  margin-top: 10px;
+  padding: 12px;
+  background: #f3e8ff;
+  border-radius: 12px;
+  color: #4c1d95;
+  animation: fadeIn 0.5s ease-in-out;
+  min-height: 50px;
+}
+
+.response-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.response-buttons button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+#copyBtn {
+  background: #a78bfa;
+  color: white;
+}
+
+#copyBtn:hover {
+  background: #8b5cf6;
+}
+
+#clearBtn {
+  background: #ec4899;
+  color: white;
+}
+
+#clearBtn:hover {
+  background: #db2777;
+}
+
+footer {
+  background: #faf5ff;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #ddd;
+}
+
+#askBtn {
+  width: 90%;
+  padding: 12px;
+  font-size: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #8b5cf6;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#askBtn:hover {
+  background: #7c3aed;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hidden {
+  display: none;
+}
